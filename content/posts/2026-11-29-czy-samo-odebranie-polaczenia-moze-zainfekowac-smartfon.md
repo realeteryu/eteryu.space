@@ -89,7 +89,7 @@ Ryzyko zaczyna się dopiero wtedy, gdy wykonasz akcję. Klikniesz link, zainstal
 
 [^2]: Calif. (2026, September 8). *WeWorm*. [Link](https://calif.io/research/weworm)
 
-[^3]: Weatherbed, J. (2026, January 29). *Google disables Take a Message on older Pixel phones amid audio leak bug*. The Verge. [Link](https://www.theverge.com/news/869965-google-pixel-4-5-take-a-message-disabled-audio-leak)
+[^3]: Weatherbed, J. (2026, January 29). *Google disables Take a Message on older Pixel phones amid audio leak bug*. The Verge. [Link](https://on.theverge.com/news/869965/google-pixel-4-5-take-a-message-disabled-audio-leak)
 
 [^4]: Ofcom. (2026, January 22). *Refresher messaging on Silent and Abandoned Calls*. [Link](https://www.ofcom.org.uk/phones-and-broadband/unwanted-calls-and-messages/refresher-messaging-on-silent-and-abandoned-calls)
 
@@ -99,7 +99,7 @@ Ryzyko zaczyna się dopiero wtedy, gdy wykonasz akcję. Klikniesz link, zainstal
 
 [^7]: Urząd Komunikacji Elektronicznej. (2024, July 23). *Rekomendacje dotyczące informacji o CLI spoofing*. [Link](https://bip.uke.gov.pl/bezpieczenstwo/rekomendacje-dotyczace-informacji-o-cli-spoofing,23,2.html)
 
-[^8]: CANARD GITD. (2026, October 20). *UWAGA!!! Próby wyłudzenia SMS - Naruszenia na Autostradzie A2*. [Link](https://www.canard.gitd.gov.pl/cms/web/guest/o-nas/aktualnosci/-/asset_publisher/bhfq/content/wyludzenie_naruszenia_na_a2)
+[^8]: Ministerstwo Cyfryzacji. (n.d.). *Mamy pierwszy milion! Jak CERT Polska walczy z oszustwami komputerowymi*. [Link](https://www.gov.pl/web/cyfryzacja/mamy-pierwszy-milion-jak-cert-polska-walczy-z-oszustwami-komputerowymi)
 
 [^9]: CERT Polska. (2026, April 8). *Raport roczny z działalności CERT Polska w 2025 roku*. [Link](https://cert.pl/uploads/docs/Raport_CP_2025.pdf)
 
