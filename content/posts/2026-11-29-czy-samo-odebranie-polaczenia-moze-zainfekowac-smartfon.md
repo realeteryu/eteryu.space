@@ -89,7 +89,7 @@ Ryzyko zaczyna się dopiero wtedy, gdy wykonasz akcję. Klikniesz link, zainstal
 
 [^2]: Calif. (2026, September 8). *WeWorm*. [Link](https://calif.io/research/weworm)
 
-[^3]: Weatherbed, J. (2026, January 29). *Google disables Take a Message on older Pixel phones amid audio leak bug*. The Verge. [Link](https://on.theverge.com/news/869965-google-pixel-4-5-take-a-message-disabled-audio-leak)
+[^3]: Weatherbed, J. (2026, January 29). *Google disables Take a Message on older Pixel phones amid audio leak bug*. The Verge. [Link](https://www.theverge.com/news/869965/google-pixel-4-5-take-a-message-disabled-audio-leak)
 
 [^4]: Ofcom. (2026, January 22). *Refresher messaging on Silent and Abandoned Calls*. [Link](https://www.ofcom.org.uk/phones-and-broadband/unwanted-calls-and-messages/refresher-messaging-on-silent-and-abandoned-calls)
 
