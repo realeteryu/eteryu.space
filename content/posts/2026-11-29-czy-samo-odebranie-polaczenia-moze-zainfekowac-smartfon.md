@@ -34,7 +34,7 @@ Najprawdopodobniej trafiłeś na *robocalla* albo tzw. „głuche połączenie".
 
 Mechanizm bywa prozaiczny. Brytyjski regulator rynku telekomunikacyjnego Ofcom wskazuje, że ciche połączenia mogą być generowane przez systemy automatycznego wybierania (ACS) i dialery predykcyjne. Taki system wybiera wiele numerów jednocześnie, zakładając, że część osób nie odbierze. Gdy połączenia odbierze więcej osób, niż jest dostępnych konsultantów, system nie ma komu przekazać rozmowy. Odbiorca słyszy wówczas ciszę, a połączenie zostaje przerwane[^4].
 
-Warto wiedzieć, że samo odebranie potwierdza, że numer jest aktywny i że ktoś go odbiera. To nie infekcja, ale realna konsekwencja. Taki numer może trafić na listę numerów, do których warto dzwonić ponownie, w tym do bardziej rozbudowanych oszustw telefonicznych, określanych jako *vishing*[^5]. Według raportu rocznego CERT Polska za 2025 rok oszustwa komputerowe, w tym telefoniczne, stanowiły 97% wszystkich zgłoszonych incydentów[^9].
+Warto wiedzieć, że samo odebranie potwierdza, że numer jest aktywny i że ktoś go odbiera. To nie infekcja, ale realna konsekwencja. Taki numer może trafić na listę numerów, do których warto dzwonić ponownie, w tym do bardziej rozbudowanych oszustw telefonicznych, określanych jako *vishing*.
 
 ## Kiedy jednak warto się martwić
 
@@ -45,7 +45,7 @@ Nie samo odebranie, ale to, co robisz po odebraniu, może być niebezpieczne. Pr
 - podasz kod weryfikacyjny lub dane logowania,
 - oddzwonisz na numer premium albo niezweryfikowany numer.
 
-To klasyczne mechanizmy socjotechniczne. CERT Polska opisuje schemat, w którym przestępca kontaktuje się telefonicznie, przedstawia pilną sytuację (np. próbę zaciągnięcia kredytu na dane ofiary) i nakłania do zainstalowania oprogramowania do zdalnego dostępu, takiego jak AnyDesk, a następnie do zalogowania się na konto bankowe[^6]. Odebranie połączenia jest tylko pierwszym krokiem. Reszta zależy od tego, czy dasz się nakłonić do dalszych działań.
+To klasyczne mechanizmy socjotechniczne. CERT Polska opisuje schemat, w którym przestępca kontaktuje się telefonicznie, przedstawia pilną sytuację (np. próbę zaciągnięcia kredytu na dane ofiary) i nakłania do zainstalowania oprogramowania do zdalnego dostępu, takiego jak AnyDesk, a następnie do zalogowania się na konto bankowe[^5]. Odebranie połączenia jest tylko pierwszym krokiem. Reszta zależy od tego, czy dasz się nakłonić do dalszych działań.
 
 ## Kiedy połączenie może być niebezpieczne i dlaczego to inna kategoria
 
@@ -64,18 +64,18 @@ To nie jest ten sam przypadek co zwykłe połączenie GSM. WeChat ma własny sto
 Jeśli odebrałeś połączenie, które wydało Ci się podejrzane:
 
 - rozłącz się. Nie kontynuuj rozmowy, jeśli nie masz pewności, kto dzwoni.
-- nie oddzwaniaj na niezweryfikowany numer. Przestępcy potrafią sfałszować numer, który wyświetla się na ekranie (*spoofing*). Aby zweryfikować rozmówcę, rozłącz się i zadzwoń na numer znaleziony na oficjalnej stronie instytucji[^7].
+- nie oddzwaniaj na niezweryfikowany numer. Przestępcy potrafią sfałszować numer, który wyświetla się na ekranie (*spoofing*). Aby zweryfikować rozmówcę, rozłącz się i zadzwoń na numer znaleziony na oficjalnej stronie instytucji[^6].
 - nie udostępniaj haseł, kodów ani danych logowania.
-- nie instaluj oprogramowania polecanego przez dzwoniącego. Pracownicy banków nigdy nie proszą o zdalny dostęp do komputera czy telefonu[^6].
+- nie instaluj oprogramowania polecanego przez dzwoniącego. Pracownicy banków nigdy nie proszą o zdalny dostęp do komputera czy telefonu[^5].
 - zablokuj numer, jeśli to możliwe.
 
 Nie ma potrzeby resetowania telefonu tylko dlatego, że odebrało się podejrzane połączenie. Jeśli telefon działa poprawnie, nie ma powodów do obaw.[^1]
 
-Jeśli otrzymasz podejrzaną wiadomość SMS, możesz przekazać ją do CERT Polska na bezpłatny numer **8080**. Numer działa 24/7, a zgłoszenia trafiają do analityków, którzy wykorzystują je do tworzenia nowych wzorców złośliwych wiadomości[^8].
+Jeśli otrzymasz podejrzaną wiadomość SMS, możesz przekazać ją do CERT Polska na bezpłatny numer **8080**. Numer działa 24/7, a zgłoszenia trafiają do analityków, którzy wykorzystują je do tworzenia nowych wzorców złośliwych wiadomości[^7].
 
 ## Uwaga dla dociekliwych: warstwa baseband
 
-Powyższe wyjaśnienie dotyczy warstwy aplikacji, czyli tej, z którą użytkownik ma bezpośredni kontakt. Na znacznie niższym poziomie, w tzw. warstwie baseband (odpowiedzialnej za łączność radiową), mogą istnieć inne, ściśle określone wektory ataku. Badacze z Google Project Zero opisali podatności w modemach Exynos, które pozwalały na zdalne wykonanie kodu z internetu do basebandu bez interakcji użytkownika. Wystarczał do tego numer telefonu ofiary[^10]. To poważne problemy, ale wymagają zaawansowanej wiedzy i specyficznych warunków. Nie są tym samym co „infekcja przez zwykłe odebranie połączenia". Warto o tym wiedzieć, ale nie zmienia to praktycznego wniosku: standardowe odebranie połączenia GSM nie instaluje malware.
+Powyższe wyjaśnienie dotyczy warstwy aplikacji, czyli tej, z którą użytkownik ma bezpośredni kontakt. Na znacznie niższym poziomie, w tzw. warstwie baseband (odpowiedzialnej za łączność radiową), mogą istnieć inne, ściśle określone wektory ataku. Badacze z Google Project Zero opisali podatności w modemach Exynos, które pozwalały na zdalne wykonanie kodu z internetu do basebandu bez interakcji użytkownika. Wystarczał do tego numer telefonu ofiary[^8]. To poważne problemy, ale wymagają zaawansowanej wiedzy i specyficznych warunków. Nie są tym samym co „infekcja przez zwykłe odebranie połączenia". Warto o tym wiedzieć, ale nie zmienia to praktycznego wniosku: standardowe odebranie połączenia GSM nie instaluje malware.
 
 ## Podsumowanie
 
@@ -89,18 +89,14 @@ Ryzyko zaczyna się dopiero wtedy, gdy wykonasz akcję. Klikniesz link, zainstal
 
 [^2]: Calif. (2026, September 8). *WeWorm*. [Link](https://calif.io/research/weworm)
 
-[^3]: Weatherbed, J. (2026, January 29). *Google disables Take a Message on older Pixel phones amid audio leak bug*. The Verge. [Link](https://on.theverge.com/news/869965/google-pixel-4-5-take-a-message-disabled-audio-leak)
+[^3]: Weatherbed, J. (2026, January 29). *Google disables Take a Message on older Pixel phones amid audio leak bug*. The Verge. [Link](https://on.theverge.com/news/869965-google-pixel-4-5-take-a-message-disabled-audio-leak)
 
 [^4]: Ofcom. (2026, January 22). *Refresher messaging on Silent and Abandoned Calls*. [Link](https://www.ofcom.org.uk/phones-and-broadband/unwanted-calls-and-messages/refresher-messaging-on-silent-and-abandoned-calls)
 
-[^5]: Gravis IT. (2026, August 18). *Deepfake w telefonie od szefa: jak AI zmieniło phishing i quishing w 2026 roku*. [Link](https://gravis.pl/blog/ai-phishing-deepfake-quishing-2026)
+[^5]: CERT Polska. (2023, February). *Ataki socjotechniczne*. [Link](https://cert.pl/posts/2023/02/scam-anydesk/)
 
-[^6]: CERT Polska. (2023, February). *Ataki socjotechniczne*. [Link](https://cert.pl/posts/2023/02/scam-anydesk/)
+[^6]: Urząd Komunikacji Elektronicznej. (2024, July 23). *Rekomendacje dotyczące informacji o CLI spoofing*. [Link](https://bip.uke.gov.pl/bezpieczenstwo/rekomendacje-dotyczace-informacji-o-cli-spoofing,23,2.html)
 
-[^7]: Urząd Komunikacji Elektronicznej. (2024, July 23). *Rekomendacje dotyczące informacji o CLI spoofing*. [Link](https://bip.uke.gov.pl/bezpieczenstwo/rekomendacje-dotyczace-informacji-o-cli-spoofing,23,2.html)
+[^7]: Ministerstwo Cyfryzacji. (n.d.). *Mamy pierwszy milion! Jak CERT Polska walczy z oszustwami komputerowymi*. [Link](https://www.gov.pl/web/cyfryzacja/mamy-pierwszy-milion-jak-cert-polska-walczy-z-oszustwami-komputerowymi)
 
-[^8]: Ministerstwo Cyfryzacji. (n.d.). *Mamy pierwszy milion! Jak CERT Polska walczy z oszustwami komputerowymi*. [Link](https://www.gov.pl/web/cyfryzacja/mamy-pierwszy-milion-jak-cert-polska-walczy-z-oszustwami-komputerowymi)
-
-[^9]: CERT Polska. (2026, April 8). *Raport roczny z działalności CERT Polska w 2025 roku*. [Link](https://cert.pl/uploads/docs/Raport_CP_2025.pdf)
-
-[^10]: SecurityWeek. (n.d.). *Project Zero: Samsung Mobile Chipsets Vulnerable to Baseband Code Execution Exploits*. [Link](https://www.securityweek.com/project-zero-samsung-mobile-chipsets-vulnerable-to-baseband-code-execution-exploits/)
+[^8]: SecurityWeek. (n.d.). *Project Zero: Samsung Mobile Chipsets Vulnerable to Baseband Code Execution Exploits*. [Link](https://www.securityweek.com/project-zero-samsung-mobile-chipsets-vulnerable-to-baseband-code-execution-exploits/)
